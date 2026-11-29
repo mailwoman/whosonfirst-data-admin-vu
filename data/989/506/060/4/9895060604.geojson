@@ -9,6 +9,18 @@
     "geom:bbox":"169.4125,-19.48486,169.4125,-19.48486",
     "geom:latitude":-19.48486,
     "geom:longitude":169.4125,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Lapang Towa",
+    "gn:country_code":"VU",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12201062,
+    "gn:latitude":-19.48486,
+    "gn:longitude":169.4125,
+    "gn:modification_date":"2022-11-05",
+    "gn:name":"Lapang Towa",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12201062: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12201062"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060604,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Lapang Towa",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

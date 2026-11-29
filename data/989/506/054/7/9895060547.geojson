@@ -9,6 +9,18 @@
     "geom:bbox":"169.43524,-19.4949,169.43524,-19.4949",
     "geom:latitude":-19.4949,
     "geom:longitude":169.43524,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Lownasunen",
+    "gn:country_code":"VU",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12200952,
+    "gn:latitude":-19.4949,
+    "gn:longitude":169.43524,
+    "gn:modification_date":"2022-11-05",
+    "gn:name":"Lownasunen",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12200952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12200952"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060547,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Lownasunen",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

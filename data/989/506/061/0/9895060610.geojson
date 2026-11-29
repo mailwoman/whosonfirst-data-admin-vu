@@ -9,6 +9,18 @@
     "geom:bbox":"169.39203,-19.49195,169.39203,-19.49195",
     "geom:latitude":-19.49195,
     "geom:longitude":169.39203,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"King Cross",
+    "gn:country_code":"VU",
+    "gn:dem":286,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12201069,
+    "gn:latitude":-19.49195,
+    "gn:longitude":169.39203,
+    "gn:modification_date":"2022-11-05",
+    "gn:name":"King Cross",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12201069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12201069"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060610,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"King Cross",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

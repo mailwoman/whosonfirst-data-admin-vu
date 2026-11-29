@@ -9,6 +9,18 @@
     "geom:bbox":"169.74997,-20.20147,169.74997,-20.20147",
     "geom:latitude":-20.20147,
     "geom:longitude":169.74997,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Anwaitch",
+    "gn:country_code":"VU",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12200732,
+    "gn:latitude":-20.20147,
+    "gn:longitude":169.74997,
+    "gn:modification_date":"2020-12-14",
+    "gn:name":"Anwaitch",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12200732: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12200732"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060484,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Anwaitch",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

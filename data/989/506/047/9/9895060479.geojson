@@ -9,6 +9,18 @@
     "geom:bbox":"168.17617,-17.70558,168.17617,-17.70558",
     "geom:latitude":-17.70558,
     "geom:longitude":168.17617,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Tukutuku",
+    "gn:country_code":"VU",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12164468,
+    "gn:latitude":-17.70558,
+    "gn:longitude":168.17617,
+    "gn:modification_date":"2020-05-11",
+    "gn:name":"Tukutuku",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680893 (Shefa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12164468: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12164468"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060479,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Tukutuku",
     "wof:parent_id":85680893,
     "wof:placetype":"locality",

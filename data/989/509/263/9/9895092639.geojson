@@ -9,6 +9,18 @@
     "geom:bbox":"169.86168,-20.24532,169.86168,-20.24532",
     "geom:latitude":-20.24532,
     "geom:longitude":169.86168,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Ahajom",
+    "gn:country_code":"VU",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12200766,
+    "gn:latitude":-20.24532,
+    "gn:longitude":169.86168,
+    "gn:modification_date":"2020-12-14",
+    "gn:name":"Ahajom",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12200766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12200766"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092639,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Ahajom",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

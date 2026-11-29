@@ -9,6 +9,18 @@
     "geom:bbox":"167.31208,-13.50787,167.31208,-13.50787",
     "geom:latitude":-13.50787,
     "geom:longitude":167.31208,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Lekwiyangle",
+    "gn:country_code":"VU",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11863467,
+    "gn:latitude":-13.50787,
+    "gn:longitude":167.31208,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Lekwiyangle",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11863467: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11863467"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060456,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Lekwiyangle",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

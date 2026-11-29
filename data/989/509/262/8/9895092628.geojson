@@ -9,6 +9,18 @@
     "geom:bbox":"168.22449,-17.60572,168.22449,-17.60572",
     "geom:latitude":-17.60572,
     "geom:longitude":168.22449,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Lelo",
+    "gn:country_code":"VU",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12164485,
+    "gn:latitude":-17.60572,
+    "gn:longitude":168.22449,
+    "gn:modification_date":"2020-05-11",
+    "gn:name":"Lelo",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680893 (Shefa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12164485: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12164485"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092628,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Lelo",
     "wof:parent_id":85680893,
     "wof:placetype":"locality",

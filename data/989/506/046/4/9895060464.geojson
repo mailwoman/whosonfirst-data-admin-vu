@@ -9,6 +9,18 @@
     "geom:bbox":"167.51905,-13.75699,167.51905,-13.75699",
     "geom:latitude":-13.75699,
     "geom:longitude":167.51905,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Queso",
+    "gn:country_code":"VU",
+    "gn:dem":42,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12000466,
+    "gn:latitude":-13.75699,
+    "gn:longitude":167.51905,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Queso",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12000466: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12000466"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060464,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Queso",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

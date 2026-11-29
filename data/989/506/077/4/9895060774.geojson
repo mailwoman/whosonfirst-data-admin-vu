@@ -9,6 +9,18 @@
     "geom:bbox":"169.28996,-19.51033,169.28996,-19.51033",
     "geom:latitude":-19.51033,
     "geom:longitude":169.28996,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Lenkougan",
+    "gn:country_code":"VU",
+    "gn:dem":237,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12201263,
+    "gn:latitude":-19.51033,
+    "gn:longitude":169.28996,
+    "gn:modification_date":"2022-11-05",
+    "gn:name":"Lenkougan",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12201263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12201263"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060774,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Lenkougan",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",
