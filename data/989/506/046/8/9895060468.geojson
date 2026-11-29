@@ -9,6 +9,18 @@
     "geom:bbox":"167.52611,-13.77098,167.52611,-13.77098",
     "geom:latitude":-13.77098,
     "geom:longitude":167.52611,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Keyembak",
+    "gn:country_code":"VU",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12000470,
+    "gn:latitude":-13.77098,
+    "gn:longitude":167.52611,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Keyembak",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12000470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12000470"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060468,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Keyembak",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

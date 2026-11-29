@@ -9,6 +9,18 @@
     "geom:bbox":"169.78248,-20.23979,169.78248,-20.23979",
     "geom:latitude":-20.23979,
     "geom:longitude":169.78248,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Ithvarei",
+    "gn:country_code":"VU",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12200743,
+    "gn:latitude":-20.23979,
+    "gn:longitude":169.78248,
+    "gn:modification_date":"2020-12-14",
+    "gn:name":"Ithvarei",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12200743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12200743"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092634,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Ithvarei",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

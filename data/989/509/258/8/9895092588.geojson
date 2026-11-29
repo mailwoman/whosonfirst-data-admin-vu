@@ -9,6 +9,18 @@
     "geom:bbox":"167.64897,-13.697,167.64897,-13.697",
     "geom:latitude":-13.697,
     "geom:longitude":167.64897,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Amoyug",
+    "gn:country_code":"VU",
+    "gn:dem":25,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11873722,
+    "gn:latitude":-13.697,
+    "gn:longitude":167.64897,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Amoyug",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11873722: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11873722"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092588,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Amoyug",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

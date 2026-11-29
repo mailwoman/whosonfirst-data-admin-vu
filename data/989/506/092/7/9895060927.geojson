@@ -9,6 +9,18 @@
     "geom:bbox":"169.29911,-19.42784,169.29911,-19.42784",
     "geom:latitude":-19.42784,
     "geom:longitude":169.29911,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Yakislanuman",
+    "gn:country_code":"VU",
+    "gn:dem":334,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12201470,
+    "gn:latitude":-19.42784,
+    "gn:longitude":169.29911,
+    "gn:modification_date":"2022-11-05",
+    "gn:name":"Yakislanuman",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12201470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12201470"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060927,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Yakislanuman",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

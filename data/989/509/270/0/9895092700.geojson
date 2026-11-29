@@ -9,6 +9,18 @@
     "geom:bbox":"167.98501,-16.30467,167.98501,-16.30467",
     "geom:latitude":-16.30467,
     "geom:longitude":167.98501,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Sanesup",
+    "gn:country_code":"VU",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645368,
+    "gn:latitude":-16.30467,
+    "gn:longitude":167.98501,
+    "gn:modification_date":"2026-05-22",
+    "gn:name":"Sanesup",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680883 (Malampa), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645368: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645368"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092700,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Sanesup",
     "wof:parent_id":85680883,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"170.20675,-19.51879,170.20675,-19.51879",
     "geom:latitude":-19.51879,
     "geom:longitude":170.20675,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Ishia",
+    "gn:country_code":"VU",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12201536,
+    "gn:latitude":-19.51879,
+    "gn:longitude":170.20675,
+    "gn:modification_date":"2022-11-05",
+    "gn:name":"Ishia",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12201536: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12201536"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092699,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Ishia",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",

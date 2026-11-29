@@ -9,6 +9,18 @@
     "geom:bbox":"166.6249,-13.24648,166.6249,-13.24648",
     "geom:latitude":-13.24648,
     "geom:longitude":166.6249,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Tegua",
+    "gn:country_code":"VU",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12097537,
+    "gn:latitude":-13.24648,
+    "gn:longitude":166.6249,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Tegua",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097537: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097537"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060476,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Tegua",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"167.539,-13.89649,167.539,-13.89649",
     "geom:latitude":-13.89649,
     "geom:longitude":167.539,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Lese",
+    "gn:country_code":"VU",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12002391,
+    "gn:latitude":-13.89649,
+    "gn:longitude":167.539,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Lese",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12002391: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12002391"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092606,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Lese",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

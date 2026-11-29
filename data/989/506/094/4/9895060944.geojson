@@ -9,6 +9,18 @@
     "geom:bbox":"168.17227,-15.67547,168.17227,-15.67547",
     "geom:latitude":-15.67547,
     "geom:longitude":168.17227,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Wutsunmel",
+    "gn:country_code":"VU",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547528,
+    "gn:latitude":-15.67547,
+    "gn:longitude":168.17227,
+    "gn:modification_date":"2023-08-03",
+    "gn:name":"Wutsunmel",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680887 (Penama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547528"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060944,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Wutsunmel",
     "wof:parent_id":85680887,
     "wof:placetype":"locality",

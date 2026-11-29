@@ -9,6 +9,18 @@
     "geom:bbox":"166.70451,-13.42703,166.70451,-13.42703",
     "geom:latitude":-13.42703,
     "geom:longitude":166.70451,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Kusowa",
+    "gn:country_code":"VU",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11863462,
+    "gn:latitude":-13.42703,
+    "gn:longitude":166.70451,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Kusowa",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11863462: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11863462"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092582,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933245,
     "wof:name":"Kusowa",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"167.48793,-13.90824,167.48793,-13.90824",
     "geom:latitude":-13.90824,
     "geom:longitude":167.48793,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Litow",
+    "gn:country_code":"VU",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12000375,
+    "gn:latitude":-13.90824,
+    "gn:longitude":167.48793,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Litow",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680871 (Torba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12000375: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12000375"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060462,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Litow",
     "wof:parent_id":85680871,
     "wof:placetype":"locality",

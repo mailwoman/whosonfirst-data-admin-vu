@@ -9,6 +9,18 @@
     "geom:bbox":"169.24319,-19.46124,169.24319,-19.46124",
     "geom:latitude":-19.46124,
     "geom:longitude":169.24319,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Lounapkiko",
+    "gn:country_code":"VU",
+    "gn:dem":131,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12201344,
+    "gn:latitude":-19.46124,
+    "gn:longitude":169.24319,
+    "gn:modification_date":"2022-11-05",
+    "gn:name":"Lounapkiko",
+    "gn:timezone":"Pacific/Efate",
     "iso:country":"VU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680881 (Tafea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12201344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12201344"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060834,
-    "wof:lastmodified":1795735037,
+    "wof:lastmodified":1795933245,
     "wof:name":"Lounapkiko",
     "wof:parent_id":85680881,
     "wof:placetype":"locality",
